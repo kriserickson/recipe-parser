@@ -2,6 +2,8 @@
 
 This project builds a supervised learning system that classifies text segments in raw HTML recipe pages into structured components: **title**, **ingredients**, **directions**, and **image links**.
 
+Used in the blog tutorials [Experiments in Supervised Learning](https://agingcoder.com/posts/experiments-in-supervised-learning/).
+
 ## 📁 Project Structure
 
 ```
